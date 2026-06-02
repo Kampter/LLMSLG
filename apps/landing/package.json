@@ -24,7 +24,7 @@
     "@types/react": "^19.0.1",
     "@types/react-dom": "^19.0.1",
     "eslint": "catalog:",
-    "eslint-config-next": "^15.0.3",
+    "eslint-config-next": "^15.5.19",
     "typescript": "catalog:",
     "vitest": "catalog:"
   }
