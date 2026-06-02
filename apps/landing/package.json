@@ -16,12 +16,12 @@
   "dependencies": {
     "@llmslg/types": "workspace:*",
     "next": "^15.0.3",
-    "react": "^19.0.0",
+    "react": "^19.2.7",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@types/node": "catalog:",
-    "@types/react": "^19.0.1",
+    "@types/react": "^19.2.16",
     "@types/react-dom": "^19.0.1",
     "eslint": "catalog:",
     "eslint-config-next": "^15.0.3",
